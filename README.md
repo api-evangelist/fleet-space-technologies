@@ -1,4 +1,4 @@
-# Fleet Space Technologies Pty Ltd
+# Fleet Space Technologies
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fleet Space Technologies Pty Ltd provides satellite-enabled seismic intelligence and end‑to‑end mineral exploration solutions. Their ExoSphere platform integrates proprietary satellite networks, AI‑driven data acquisition, and 3D subsurface modeling to deliver real‑time insights for responsible exploration on Earth and beyond. The company aims to advance humanity’s frontiers with sustainable, low‑impact technologies, supporting mining, defence, and space missions.
+Fleet Space Technologies builds space‑enabled technology to solve global challenges, delivering satellite‑enabled seismic and multiphysics data acquisition for mineral exploration, defence, and space sectors. Their integrated 3D exploration models combine geology, geophysics, AI and edge computing to de‑risk decisions, accelerate discovery, and empower humanity’s exploration of new worlds.
 
-**Areas:** Company · Satellite · Seismic · Mineral Exploration · Space
+**Areas:** Company · Space · Seismic · Exploration · Technology
 
-## Fleet Space Technologies Pty Ltd on APIs.io
+## Fleet Space Technologies on APIs.io
 
-Everything profiled for Fleet Space Technologies Pty Ltd is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fleet-space-technologies/](https://apis.io/providers/fleet-space-technologies/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Fleet Space Technologies is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fleet-space-technologies/](https://apis.io/providers/fleet-space-technologies/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,8 +80,8 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fleet Space Technologies Pty Ltd Domain Security](https://apis.io/security/fleet-space-technologies/fleet-space-technologies-domain-security/)
-- [Fleet Space Technologies Pty Ltd Vulnerability Disclosure](https://apis.io/security/fleet-space-technologies/fleet-space-technologies-vulnerability-disclosure/)
+- [Fleet Space Technologies Domain Security](https://apis.io/security/fleet-space-technologies/fleet-space-technologies-domain-security/)
+- [Fleet Space Technologies Vulnerability Disclosure](https://apis.io/security/fleet-space-technologies/fleet-space-technologies-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -142,7 +142,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fleet Space Technologies Pty Ltd: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fleet Space Technologies: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
